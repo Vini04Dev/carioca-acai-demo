@@ -1,4 +1,4 @@
-// Ajudantes de tela usados pelo cardápio e pelo painel.
+// Ajudantes de tela usados pelo cardápio e pelo acompanhamento do pedido.
 const ESPECIAIS = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 class Pronto {
     constructor(texto) {
