@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meu pedido na Carioca Açaí</title>
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Grandstander:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/icone.png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/loja.css">
+    <script type="module" src="js/pedido.js"></script>
+</head>
+<body>
+    <p class="demonstracao" id="demonstracao" hidden>Demonstração: você também é o dono. <a href="painel.html" target="_blank">Abra o painel e responda este pedido</a></p>
+    <header class="cabecalho">
+        <div class="largura"><a class="marca-loja" href="index.html"><img src="img/logo-nome.svg" width="112" height="40" alt="Carioca"></a><a href="index.html#cardapio">Cardápio</a></div>
+    </header>
+    <div class="ondas"></div>
+    <main class="acompanhar" id="pedido" aria-live="polite"><p>Buscando seu pedido...</p></main>
+    <div class="aviso" id="aviso" role="status"></div>
+</body>
+</html>

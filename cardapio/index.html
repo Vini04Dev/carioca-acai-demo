@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carioca Açaí: monte e peça o seu</title>
+    <meta name="description" content="Cardápio digital da Carioca Açaí, em São Sebastião do Paraíso. Monte seu açaí, peça e acompanhe o preparo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Grandstander:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/icone.png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/loja.css">
+    <script type="module" src="js/loja.js"></script>
+</head>
+<body>
+    <p class="demonstracao" id="demonstracao" hidden>Demonstração: nenhum pedido chega a uma loja real. <a href="painel.html">Veja o painel do dono</a></p>
+    <header class="cabecalho">
+        <div class="largura">
+            <a class="marca-loja" href="index.html"><img src="img/logo-nome.svg" width="112" height="40" alt="Carioca"></a>
+            <a class="opcional" href="../">Conheça</a>
+            <a class="opcional" href="#cardapio">Cardápio</a>
+            <a class="opcional" href="#visita">Horários</a>
+            <a id="ultimo-pedido" hidden>Meu pedido</a>
+            <button class="botao manga" id="abrir-sacola" type="button">Sacola <span id="contagem"></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="abertura">
+            <div class="largura">
+                <div>
+                    <span class="situacao" id="situacao">Consultando o horário</span>
+                    <h1>Açaí montado do seu jeito</h1>
+                    <p>Escolha o tamanho, combine frutas, cremes e caldas e acompanhe o preparo pelo celular.</p>
+                    <button class="botao manga" id="montar" type="button" hidden>Montar meu açaí</button>
+                </div>
+                <img src="img/banner.webp" width="1024" height="572" alt="Mesa de madeira com copos de açaí, bolo de chocolate, sacolés e frutas">
+            </div>
+        </section>
+        <div class="ondas"></div>
+
+        <section class="cardapio largura" id="cardapio">
+            <h2>Cardápio</h2>
+            <div class="produtos" id="produtos"><p>Carregando o cardápio...</p></div>
+        </section>
+
+        <section class="visita" id="visita">
+            <div class="largura">
+                <div>
+                    <h2>Passe na loja</h2>
+                    <p>Rua Antônio Pereira dos Santos, 470<br>Jardim Diamantina, São Sebastião do Paraíso, MG</p>
+                    <p class="formas">Pagamento em dinheiro, Pix ou cartão.</p>
+                </div>
+                <div>
+                    <h2>Horários</h2>
+                    <table class="horarios"><tbody id="horarios"></tbody></table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="ondas"></div>
+    <footer class="rodape">
+        <div class="largura">Projeto de Sergio Vinicius Santos para a disciplina Fundamentos em Nuvem, na UFLA, com o professor Rodrigo Aparecido.</div>
+    </footer>
+
+    <dialog id="montagem" aria-labelledby="titulo-montagem"></dialog>
+    <dialog id="sacola" aria-labelledby="titulo-sacola"></dialog>
+    <div class="aviso" id="aviso" role="status"></div>
+</body>
+</html>
